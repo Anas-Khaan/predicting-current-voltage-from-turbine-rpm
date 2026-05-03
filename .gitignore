@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Conda
+.conda/
+
+# OS
+Thumbs.db
+
+# Project docs and captures
+Capture12.PNG
+Capture13.PNG
+chat_1.me
+AI_Semester_Project (2).extracted.txt
+AI_Semester_Project (2).pdf
+
+# Data and artifacts
+data/
+models/checkpoints/
+models/plots/
+models/best/
+
+# Large or temporary files
+*.tmp
+*.log
