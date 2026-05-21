@@ -1,0 +1,21 @@
+{
+  "model": "state_space_polynomial_nn",
+  "nb": 1,
+  "na": 1,
+  "train_mse_orig": 6.164842147882155e-08,
+  "val_mse_orig": 6.829620957660154e-08,
+  "test_mse_mean": 5.611693034255417e-07,
+  "test_mse_max": 6.973974400732563e-07,
+  "test_mse": [
+    6.660914002077634e-07,
+    6.013498173297008e-07,
+    6.973974400732563e-07,
+    2.7983855609144615e-07
+  ],
+  "details": {
+    "alpha_voltage": 1e-10,
+    "alpha_current": 10.0,
+    "degree": 2,
+    "state": "previous predicted Voltage/Current plus RPM lag"
+  }
+}

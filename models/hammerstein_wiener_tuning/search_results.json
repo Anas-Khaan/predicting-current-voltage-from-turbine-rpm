@@ -1,0 +1,29 @@
+[
+  {
+    "model": "hammerstein_wiener_ridge",
+    "nb": 1,
+    "na": 1,
+    "train_mse_orig": 6.164842147882155e-08,
+    "val_mse_orig": 6.829620957660154e-08,
+    "test_mse_mean": 5.611693034255417e-07,
+    "test_mse_max": 6.973974400732563e-07,
+    "test_mse": [
+      6.660914002077634e-07,
+      6.013498173297008e-07,
+      6.973974400732563e-07,
+      2.7983855609144615e-07
+    ],
+    "details": {
+      "alpha_dynamic": [
+        1e-10,
+        10.0
+      ],
+      "alpha_dynamic_voltage": 1e-10,
+      "alpha_dynamic_current": 10.0,
+      "alpha_wiener": 1e-08,
+      "input_degree": 2,
+      "output_degree": 1,
+      "feature_mode": "joint"
+    }
+  }
+]
